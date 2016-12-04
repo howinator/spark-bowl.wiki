@@ -11,3 +11,4 @@
 # Questions that need answering:
 
 * There should be persistent storage to store when the dogs were last fed, schedule, etc. Where should that persistent storage reside?
+* Should Lambda use Go as well? Apparently, you can use a python shim to run Go, but that seems almost over-engineering af.
